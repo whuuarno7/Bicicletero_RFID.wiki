@@ -19,6 +19,7 @@ KIT DE LLAVERO RFID
 ![](https://drive.google.com/drive/folders/0ByPSqauCcpFdVURqLXE4Rk5remc)
 
 
+
 Este kit incluye todo lo necesario para hacer uso de la tecnología RFID con la cual podrás controlar dispositivos usando tarjetas de proximidad usando la interfaz SPI a 3.3V.
 Especificaciones técnicas
 
