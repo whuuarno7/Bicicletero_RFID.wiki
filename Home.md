@@ -16,7 +16,7 @@ Requerimientos del proyecto:
 
 Propuestas de dispositivos iniciales:
 KIT DE LLAVERO RFID
-<img src="https://www.dropbox.com/home/digital%202?preview=RFID.jpg" />
+![](https://www.dropbox.com/home/digital%202?preview=RFID.jpg)
 
 
 
