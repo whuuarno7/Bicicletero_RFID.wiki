@@ -16,7 +16,7 @@ Requerimientos del proyecto:
 
 Propuestas de dispositivos iniciales:
 KIT DE LLAVERO RFID
-![](/media/cristian/Nuevo vol/UNAL/DIGITAL 2/RFID.jpg)
+![](https://drive.google.com/drive/folders/0ByPSqauCcpFdVURqLXE4Rk5remc)
 
 
 Este kit incluye todo lo necesario para hacer uso de la tecnología RFID con la cual podrás controlar dispositivos usando tarjetas de proximidad usando la interfaz SPI a 3.3V.
