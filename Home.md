@@ -14,7 +14,9 @@ Requerimientos del proyecto:
 
 4- Teclado de para el ingreso de una TAG.
 
-Propuestas de dispositivos iniciales:
+Cuando una bicicleta sea estacionada en el bicicletero, este activará de manera automática el sistema de censado que estará asegurando esta, eso mediante el reconocimiento de una etiqueta RFID que tendrá dicha bicicleta; la cual servirá no sólo de medio de reconocimiento si no también como medio para percatarse de la ubicación de la bicicleta. Así, si la bicicleta se intenta retirar del lugar donde fue estacionada, el lector RFID (que estará leyendo la etiqueta mencionada anteriormente) dejará de percibirla, por lo cual se dará una alerta; así si la bicicleta intenta retirarse sin antes desactivar el sistema de censado, se generará una alarma. Para desactivar el sistema de alarma y así poder retirar la bicicleta, se deberá presentar un carnet o tarjeta de identificación en el tablero de mando del bicicletero y como la tarjeta de identificación está relacionada con la etiqueta que porta la bicicleta, se desactivará el estacionamiento que esté ocupando la bicicleta que está relacionada con dicha tarjeta.
+
+### Propuestas de dispositivos iniciales:
 KIT DE LLAVERO RFID
 ![](https://www.dropbox.com/home/digital%202?preview=RFID.jpg)
 
