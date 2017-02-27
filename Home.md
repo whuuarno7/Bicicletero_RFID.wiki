@@ -4,89 +4,19 @@ SISTEMA DE ALARMA PARA BICICLETAS
 
 PROBLEMA: El problema que se busca mitigar con el desarrollo de este proyecto, es el robo de bicicletas en un entorno como el de la Universidad Nacional sede Bogotá, la idea es brindar un sistema que permita dar una alarma rápida cuando se intente retirar del sitio de parqueo las bicicletas. Para ello se usará un tag RFID adherido a la bicicleta que será censado por un lector RFID ubicado en el sitio de parqueo de la bicicleta. Para retirar la bicicleta, será necesario que el usuario, pase por un panel (otro lector RFID) otro tag que estará vinvulado con el que está adherido a su bicicleta.
 
-Requerimientos del proyecto:
+Requerimientos del proyecto, el sistema contará con los siguientes elementos
 
 1- Censado de la bicicleta (Lector RFID)
 
 2- Alarma sonora o visual.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 3- Sistema de visualización parqueadero ocupado o no.
 
 4- Teclado de para el ingreso de una TAG.
 
-Cuando una bicicleta sea estacionada en el bicicletero, este activará de manera automática el sistema de censado que estará asegurando esta, eso mediante el reconocimiento de una etiqueta RFID que tendrá dicha bicicleta; la cual servirá no sólo de medio de reconocimiento si no también como medio para percatarse de la ubicación de la bicicleta. Así, si la bicicleta se intenta retirar del lugar donde fue estacionada, el lector RFID (que estará leyendo la etiqueta mencionada anteriormente) dejará de percibirla, por lo cual se dará una alerta; así si la bicicleta intenta retirarse sin antes desactivar el sistema de censado, se generará una alarma. Para desactivar el sistema de alarma y así poder retirar la bicicleta, se deberá presentar un carnet o tarjeta de identificación en el tablero de mando del bicicletero y como la tarjeta de identificación está relacionada con la etiqueta que porta la bicicleta, se desactivará el estacionamiento que esté ocupando la bicicleta que está relacionada con dicha tarjeta.
+Cuando un usuario estacione la bicicleta, se activará de manera automática el sistema de censado que estará asegurando esta, eso mediante el reconocimiento de una etiqueta RFID que tendrá dicha bicicleta, además se encenderá un led rojo indicando que se empezó a censar. Así, si la bicicleta se intenta retirar del lugar donde fue estacionada, el lector RFID (que estará leyendo la etiqueta mencionada anteriormente) dejará de percibirla, por lo cual se dará una alerta, es decir,  si la bicicleta intenta retirarse sin antes desactivar el sistema de censado, se generará una alarma. Para desactivar el sistema de alarma y así poder retirar la bicicleta, se deberá presentar un carnet o tarjeta de identificación en el tablero de mando del bicicletero y como la tarjeta de identificación está relacionada con la etiqueta que porta la bicicleta, se desactivará el estacionamiento, encendiéndose un led verde que esté que indica que se puede retirar la bicicleta sin que se genere la alarma.
+
+El tablero de mando está pensado para dos propósitos, uno el desactivar el censado y así poder retirar la bicicleta sin generar una alarma, dos ingresar una nueva tarjeta  de identificación.
 
 ### Propuestas de dispositivos iniciales:
 KIT DE LLAVERO RFID
