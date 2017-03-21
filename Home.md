@@ -36,3 +36,6 @@ Características llavero
 Frecuencia de operación: 13.56MHz Velocidad de comunicación: 106KBPS Capacidad: 8KB EEPROM Chip: Philips Mifare 1 S50 Distancia de lectura/escritura : 2.5 ~ 10 cm Tiempo de lectura/escritura : 1 ~ 2 ms Temperatura de operación: -20 ~ 85 ¿ Capacidad de sobreescritura: > 100.000 veces
 
 http://articulo.mercadolibre.com.co/MCO-434449516-kit-rfid-rc522-con-lector-llavero-y-tarjeta-para-arduino-_JM
+
+Flujo
+![](https://fb-s-b-a.akamaihd.net/h-ak-xfp1/v/t34.0-12/17410258_1137274433048124_2135659568_n.png?oh=0058e6c636e6eccb34290e4568086fd7&oe=58D3847B&__gda__=1490184483_9d7e340d2fd52b1b1656690df1e12d02)
