@@ -39,3 +39,5 @@ http://articulo.mercadolibre.com.co/MCO-434449516-kit-rfid-rc522-con-lector-llav
 
 Flujo
 ![](https://fb-s-b-a.akamaihd.net/h-ak-xfp1/v/t34.0-12/17410258_1137274433048124_2135659568_n.png?oh=0058e6c636e6eccb34290e4568086fd7&oe=58D3847B&__gda__=1490184483_9d7e340d2fd52b1b1656690df1e12d02)
+
+![](https://fb-s-d-a.akamaihd.net/h-ak-xpl1/v/t34.0-12/17440081_1137274429714791_103294195_n.png?oh=deb76abe5177cee886c5daab69b17d69&oe=58D3A926&__gda__=1490267849_11b03b913243695692bf9ae88456bda1)
