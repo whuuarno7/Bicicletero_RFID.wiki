@@ -192,3 +192,24 @@ Cuando activamos el MOSI del SPI se transportan los datos del maestro hacia el e
 ![datapath mosi](https://cloud.githubusercontent.com/assets/25775237/26180680/64b76638-3b30-11e7-907c-1a24579f5c93.png)
 
 
+
+
+
+
+
+![codigo1](https://cloud.githubusercontent.com/assets/25775237/26259650/8948c856-3c8f-11e7-9611-f7b2970adc76.jpg)
+
+
+
+
+![senalmiso](https://cloud.githubusercontent.com/assets/25775237/26259561/314ab538-3c8f-11e7-82c2-c1199a3ecc07.jpg)
+
+
+
+
+
+
+
+
+
+
