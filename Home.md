@@ -172,6 +172,14 @@ Cuando activamos el MISO del SPI se transportan datos del esclavo hacia el maest
 
 ### Diagrama de caja miso.
 
+
+En el siguiente diagrama se muestran las señales de entrada cuando se esta realizando el proceso MISO , se tienen como entrada 
+
+
+
+
+
+
 ![diagrama de caja miso](https://cloud.githubusercontent.com/assets/25775237/26180681/64bded8c-3b30-11e7-8189-788a81ef2653.png)
 
 ### Datapah miso.
