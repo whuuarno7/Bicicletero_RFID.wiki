@@ -118,6 +118,12 @@ A continuación se muestran los diferentes diagramas que representan los element
 
 
 ### Diagrama de flujo spi.
+
+
+Se inicializan los registros del protocolo,posteriormente se inicializa el SCK del modulo,ahora si MSB(address)==1 se escribe MOSI (Master Output Slave Input), si no se leen los datos del esclavo MISO (Master Input Slave Output),despues de mirar la condición se apaga el SCK y NSS=1 y el contador del programa vuelve a 0.
+
+
+
 ![diagrama de flujo spi](https://cloud.githubusercontent.com/assets/25775237/26180686/64e92948-3b30-11e7-9e22-26bd38b93d83.png)
 
 
@@ -155,7 +161,10 @@ A continuación se muestran los diferentes diagramas que representan los element
 
 
 
-Cuando activamos el MISO del SPI se transportan datos del esclavo hacia el maestro.Como podemos ver en el diagrama de flujo contamos con dos registros y dependiendo del falnco de subida en SCK se empieza el proceso de toma de datos del esclavo hacia el maestro hasta que el contador Rd es igual a 8
+Cuando activamos el MISO del SPI se transportan datos del esclavo hacia el maestro.Como podemos ver en el diagrama de flujo contamos con dos registros y dependiendo del flanco de subida en SCK se empieza el proceso de toma de datos del esclavo hacia el maestro hasta que el contador Rd es igual a 8 y  el contador Wv=0 vuelve a iniciar se espera el nuevo flanco de subida en SCK Y se termina el ciclo. 
+
+
+
 
 
 
@@ -178,7 +187,7 @@ Cuando activamos el MISO del SPI se transportan datos del esclavo hacia el maest
 
 # MOSI
 
-Cuando activamos el MOSI del SPI se transportan los datos del maestro hacia el esclavo
+Cuando activamos el MOSI del SPI se transportan los datos del maestro hacia el esclavo, se inicia el ciclo e inicializan los registros y al registro MOSI se le asigna el valor de [7:0].Ahora si tenemos un flanco de subida realizamos un corrimiento en el registro byteWr y al registro ContadorWr lo corremos y le sumamos uno hasta que el contador sea igual a 8 cuando se cumple esta condición lo iniciamos a cero y finalizamos el ciclo.
 
 
 
