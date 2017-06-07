@@ -139,8 +139,7 @@ Se inicializan los registros del protocolo,posteriormente se inicializa el SCK d
 ### Diagrama de caja spi.
 ![diagrama de caja spi](https://cloud.githubusercontent.com/assets/25775237/26180685/64e5f2c8-3b30-11e7-86ea-7950d9c388c2.png)
 
-### Datapath spi.
-![datapath spi](https://cloud.githubusercontent.com/assets/25775237/26180684/64df23bc-3b30-11e7-9d09-196bd3b4e8e8.png)
+
 
 
 
