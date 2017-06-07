@@ -179,6 +179,8 @@ En el siguiente diagrama se muestran las señales de entrada cuando se esta real
 
 ### Datapah miso.
 El datapath cuando se estas transmitiendo datos del esclavo hacia el maestro lo podemos ver en la figura.se necesitan de 5 bloques;primero se necesita un detector de flancos de subida para que inicie la recepción de datos, un acumulador ,comparador y un bloque que nos genere el corrimiento (shifter).del acumulador tenemos la señal del contador de bits el cual se conecta con el sub-bloque del comparador y cuando se tenga un byte se genera la señal Z2 la cual se conecta de nuevo con el acumulador y es el reset para este sub-bloque.El sub-bloque (shifter) genera un corrimiento hacia la izquierda  hasta que se tenga un byte en el registro byteRd.
+
+
 ![datapath miso](https://cloud.githubusercontent.com/assets/25775237/26180679/64b3ea de bd4-3b30-11e7-8bd7-f88e74870154.png)
 
 
