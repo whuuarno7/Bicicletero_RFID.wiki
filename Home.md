@@ -178,7 +178,7 @@ En el siguiente diagrama se muestran las señales de entrada cuando se esta real
 
 
 ### Datapah miso.
-El datapath cuando se estas transmitiendo datos del esclavo hacia el maestro lo podemos ver en la figura.se necesitan de 5 bloques el primero es un detector de flancos de subida para que inicie la recepción de datos, un acumulador ,comparador y un bloque que nos genere el corrimiento (shifter).del acumulador tenemos la señal del contador de bits el cual se conecta con el sub-bloque del comparador y cuando se tenga un byte se genera la señal Z2 la cual se conecta de nuevo con el acumulador y es el reset para que termine la función de este sub-bloque.El sub-bloque (shifter) genera un corrimiento hacia la izquierda  hasta que se tenga un byte en el registro byteRd.
+El datapath cuando se esta transmitiendo datos del esclavo hacia el maestro lo podemos ver en la figura.se necesitan de 5 bloques el primero es un detector de flancos de subida para que inicie la recepción de datos, un acumulador ,comparador y un bloque que nos genere el corrimiento (shifter).del acumulador tenemos la señal del contador de bits el cual se conecta con el sub-bloque del comparador y cuando se tenga un byte se genera la señal Z2 la cual se conecta de nuevo con el acumulador y es el reset para que termine la función de este sub-bloque.El sub-bloque (shifter) genera un corrimiento hacia la izquierda  hasta que se tenga un byte en el registro byteRd.
 
 
 ![datapath miso](https://cloud.githubusercontent.com/assets/25775237/26180679/64b3ebd4-3b30-11e7-8bd7-f88e74870154.png)
@@ -193,17 +193,32 @@ El datapath cuando se estas transmitiendo datos del esclavo hacia el maestro lo 
 
 # MOSI
 
-Cuando activamos el MOSI del SPI se transportan los datos del maestro hacia el esclavo, se inicia el ciclo e inicializan los registros y al registro MOSI se le asigna el valor de [7:0].Ahora si tenemos un flanco de subida realizamos un corrimiento en el registro byteWr y al registro ContadorWr lo corremos y le sumamos uno hasta que el contador sea igual a 8 cuando se cumple esta condición lo iniciamos a cero y finalizamos el ciclo.
 
 
 
 ### Diagrama de flujo mosi.
+Cuando activamos el MOSI del SPI se transportan los datos del maestro hacia el esclavo, se inicia el ciclo e inicializan los registros y al registro MOSI se le asigna el valor de [7:0].Ahora si tenemos un flanco de subida realizamos un corrimiento en el registro byteWr y al registro ContadorWr lo corremos y le sumamos uno hasta que el contador sea igual a 8 cuando se cumple esta condición lo iniciamos a cero y finalizamos el ciclo.
+
 ![diagrama de flujo mosi](https://cloud.githubusercontent.com/assets/25775237/26180689/6594b0ba-3b30-11e7-8b29-2d8effe1d90c.png)
+
+
 
 ### Diagrama de caja mosi.
 ![diagrama de caja mosi](https://cloud.githubusercontent.com/assets/25775237/26180682/64c44164-3b30-11e7-9f29-58e12f8af5d7.png)
 
+En el diagrama de caja mosi podemos ver las entradas y salidas cuando se estan trasnmitiendo datos del maestro hacia el esclavo.las entradas son rst,init,sck y el byteWr y como salida tenemos la terminación del ciclo. 
+
+
+
+
 ### Datapath mosi.
+
+A continuación se muestra el datapath cuando se estan transmitiendo datos del maestro hacia el esclavo .se necesitan de 5 bloques el primero es un detector de flancos de subida para que inicie la recepción de datos, un acumulador ,comparador y un bloque que nos genere el corrimiento (shifter).del acumulador tenemos la señal del contador de bits el cual se conecta con el sub-bloque del comparador y cuando se tenga un byte se genera la señal Z2 la cual se conecta de nuevo con el acumulador y es el reset para que termine la función de este sub-bloque.El sub-bloque (shifter) genera un corrimiento hacia la izquierda  hasta que se tenga un byte en el registro byteRd.
+
+
+
+
+
 ![datapath mosi](https://cloud.githubusercontent.com/assets/25775237/26180680/64b76638-3b30-11e7-907c-1a24579f5c93.png)
 
 
