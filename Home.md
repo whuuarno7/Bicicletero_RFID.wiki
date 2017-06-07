@@ -1,4 +1,4 @@
-# Bicicletero_RFID
+# BikeID
 
 
 
@@ -173,18 +173,14 @@ Cuando activamos el MISO del SPI se transportan datos del esclavo hacia el maest
 ### Diagrama de caja miso.
 
 
-En el siguiente diagrama se muestran las señales de entrada cuando se esta realizando el proceso MISO , se tienen como entrada 
-
-
-
-
-
-
+En el siguiente diagrama se muestran las señales de entrada cuando se esta realizando el ciclo de lectura MISO , se tienen como entrada rst,init y el sck como salida del proceso se tiene el registro byteWr.
 ![diagrama de caja miso](https://cloud.githubusercontent.com/assets/25775237/26180681/64bded8c-3b30-11e7-8189-788a81ef2653.png)
 
-### Datapah miso.
 
-![datapath miso](https://cloud.githubusercontent.com/assets/25775237/26180679/64b3ebd4-3b30-11e7-8bd7-f88e74870154.png)
+### Datapah miso.
+El datapath cuando se estas transmitiendo datos del esclavo hacia el maestro lo podemos ver en la figura.se necesitan de 5 bloques;primero se necesita un detector de flancos de subida para que inicie la recepción de datos, un acumulador ,comparador y un bloque que nos genere el corrimiento (shifter).del acumulador tenemos la señal del contador de bits el cual se conecta con el sub-bloque del comparador y cuando se tenga un byte se genera la señal Z2 la cual se conecta de nuevo con el acumulador y es el reset para este sub-bloque.El sub-bloque (shifter) genera un corrimiento hacia la izquierda  hasta que se tenga un byte en el registro byteRd.
+![datapath miso](https://cloud.githubusercontent.com/assets/25775237/26180679/64b3ea de bd4-3b30-11e7-8bd7-f88e74870154.png)
+
 
 
 
