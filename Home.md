@@ -215,9 +215,7 @@ En el diagrama de caja mosi podemos ver las entradas y salidas cuando se estan t
 
 ### Datapath mosi.
 
-A continuación se muestra el datapath cuando se estan transmitiendo datos del maestro hacia el esclavo .se necesitan de 5 bloques el primero es un detector de flancos de subida para que inicie la recepción de datos, un acumulador ,comparador y un bloque que nos genere el corrimiento (shifter).del acumulador tenemos la señal del contador de bits el cual se conecta con el sub-bloque del comparador y cuando se tenga un byte se genera la señal Z2 la cual se conecta de nuevo con el acumulador y es el reset para que termine la función de este sub-bloque.El sub-bloque (shifter) genera un corrimiento hacia la izquierda  hasta que se tenga un byte en el registro byteRd.
-
-
+A continuación se muestra el datapath cuando se estan transmitiendo datos del maestro hacia el esclavo .se inicia con el flanco de bajada del clk a diferencia del MISO.El sub-bloque comparador recibe al registro ContadorWr y cuando se completa 1 Byte se genera un reset para el bloque del acumulador.El sub-bloque shifter genera un corrimiento hasta que se complete el byte.
 
 
 
