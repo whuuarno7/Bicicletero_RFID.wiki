@@ -225,9 +225,18 @@ A continuación se muestra el datapath cuando se estan transmitiendo datos del m
 
 
 
+### Parte del código. 
 
+En la  figura   se observa un módulo principal topSPI.V el cual llama a los  submódulos control SPI, y datapath SPI, quienes a su vez  "llaman" a otros submódulos, SCK, MOSI, MISO, NSS etc.
 
 ![codigo1](https://cloud.githubusercontent.com/assets/25775237/26259650/8948c856-3c8f-11e7-9611-f7b2970adc76.jpg)
+
+
+
+### Resultados obtenidos.
+
+
+En la figura  se puede observar dos señales, en el canal 1 (naranaja) la señal NSS, que es la que activa (en flanco de bajada) al esclavo, y en el canal 2 (azul), la señal MISO, que tendrá primero la dirección con 8 bits, y por otro lado el dato escrito con otros 8 bits. Para poder visualizar lo anterior en el osciloscopio, se puso como constantes tanto la dirección (address= 8'b00111001), así como el dato a escribir (dataWr= 8'b10001101), que es justamente lo que se observa en el canal 2.
 
 
 
