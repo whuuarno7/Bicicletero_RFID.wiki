@@ -204,9 +204,11 @@ Cuando activamos el MOSI del SPI se transportan los datos del maestro hacia el e
 
 
 ### Diagrama de caja mosi.
-![diagrama de caja mosi](https://cloud.githubusercontent.com/assets/25775237/26180682/64c44164-3b30-11e7-9f29-58e12f8af5d7.png)
 
 En el diagrama de caja mosi podemos ver las entradas y salidas cuando se estan trasnmitiendo datos del maestro hacia el esclavo.las entradas son rst,init,sck y el byteWr y como salida tenemos la terminación del ciclo. 
+
+![diagrama de caja mosi](https://cloud.githubusercontent.com/assets/25775237/26180682/64c44164-3b30-11e7-9f29-58e12f8af5d7.png)
+
 
 
 
